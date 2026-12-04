@@ -26,14 +26,14 @@
 
 ## GitHub signals
 
-<div>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/top-languages-dark.svg" />
-    <img align="right" width="48%" src="./assets/top-languages.svg" alt="Top languages" />
-  </picture>
+<div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=The-time-forever&show_icons=true&hide_border=true&bg_color=00000000&hide_rank=true&card_width=350&custom_title=GitHub%20overview&disable_animations=true&title_color=F3D494&text_color=CDD7EF&icon_color=A6B8FA" />
-    <img width="48%" src="https://github-stats-extended.vercel.app/api?username=The-time-forever&show_icons=true&hide_border=true&bg_color=00000000&hide_rank=true&card_width=350&custom_title=GitHub%20overview&disable_animations=true&title_color=8C601C&text_color=3D4B67&icon_color=4C63A5" alt="GitHub overview" />
+    <img align="top" width="400" src="https://github-stats-extended.vercel.app/api?username=The-time-forever&show_icons=true&hide_border=true&bg_color=00000000&hide_rank=true&card_width=350&custom_title=GitHub%20overview&disable_animations=true&title_color=8C601C&text_color=3D4B67&icon_color=4C63A5" alt="GitHub overview" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/top-languages-dark.svg" />
+    <img align="top" width="400" src="./assets/top-languages.svg" alt="Top languages" />
   </picture>
 </div>
 
@@ -48,7 +48,7 @@
   <img align="middle" width="17.9%" src="./assets/wanzhou-signals.gif" alt="One-eyed chibi Wanzhou with golden stars" />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=The-time-forever&hide=stars%2Ccommits%2Cprs%2Cissues%2Ccontribs&hide_title=true&hide_border=true&bg_color=00000000&card_width=120&disable_animations=true&text_color=F3D494&ring_color=82AAFF" />
-    <img align="middle" width="120" src="https://github-stats-extended.vercel.app/api?username=The-time-forever&hide=stars%2Ccommits%2Cprs%2Cissues%2Ccontribs&hide_title=true&hide_border=true&bg_color=00000000&card_width=120&disable_animations=true&text_color=8C601C&ring_color=467ACB" alt="GitHub Stats Extended rank" />
+    <img align="middle" width="14%" src="https://github-stats-extended.vercel.app/api?username=The-time-forever&hide=stars%2Ccommits%2Cprs%2Cissues%2Ccontribs&hide_title=true&hide_border=true&bg_color=00000000&card_width=120&disable_animations=true&text_color=8C601C&ring_color=467ACB" alt="GitHub Stats Extended rank" />
   </picture>
 </div>
 
