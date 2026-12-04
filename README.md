@@ -3,7 +3,7 @@
     <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-wordmark-dark.svg" />
     <img src="./assets/profile-wordmark.svg" width="52%" alt="YiXuan Xu · @The-time-forever" />
   </picture>
-  <img src="./assets/wanzhou-profile.gif" width="14%" alt="Chibi Wanzhou with gold horn accents and a red collar" />
+  <img src="./assets/wanzhou-profile.gif" width="14%" alt="Chibi Sunbringer with gold horn accents and a red collar" />
 </h1>
 
 <p align="center">I'm an automation student at Xi'an Jiaotong University. Nice to meet you！</p>
@@ -18,7 +18,7 @@
 ## GitHub activity
 
 <div align="center">
-  <img align="middle" width="17.4%" src="./assets/wanzhou-activity.gif" alt="Smiling chibi Wanzhou with pink horn accents" />
+  <img align="middle" width="17.4%" src="./assets/wanzhou-activity.gif" alt="Smiling chibi Sunbringer with pink horn accents" />
   <a href="https://github.com/The-time-forever">
     <img align="middle" width="74%" src="https://raw.githubusercontent.com/The-time-forever/The-time-forever/streak-assets/profile/contribution-board.svg" alt="Daily contribution heatmap. Higher, brighter tiles represent days with more contributions." />
   </a>
@@ -49,11 +49,11 @@
 </div>
 
 <div align="center">
-  <img align="middle" width="17.9%" src="./assets/wanzhou-signals.gif" alt="One-eyed chibi Wanzhou with golden stars" />
+  <img align="middle" width="17.9%" src="./assets/wanzhou-signals.gif" alt="One-eyed chibi Sunbringer with golden stars" />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=The-time-forever&hide=stars%2Ccommits%2Cprs%2Cissues%2Ccontribs&hide_title=true&hide_border=true&bg_color=00000000&card_width=120&disable_animations=true&text_color=F3D494&ring_color=82AAFF" />
     <img align="middle" width="14%" src="https://github-stats-extended.vercel.app/api?username=The-time-forever&hide=stars%2Ccommits%2Cprs%2Cissues%2Ccontribs&hide_title=true&hide_border=true&bg_color=00000000&card_width=120&disable_animations=true&text_color=8C601C&ring_color=467ACB" alt="GitHub Stats Extended rank" />
   </picture>
 </div>
 
-<p align="center"><sub>Wanzhou artwork and animation from <a href="https://act.mihoyo.com/zzz/event/e20261120reserve-auy9i1/index.html">Zenless Zone Zero</a> · © miHoYo</sub></p>
+<p align="center"><sub>Sunbringer artwork and animation from <a href="https://act.mihoyo.com/zzz/event/e20261120reserve-auy9i1/index.html">Zenless Zone Zero</a> · © miHoYo</sub></p>
