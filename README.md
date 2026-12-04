@@ -40,7 +40,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/The-time-forever/The-time-forever/streak-assets/profile/streak-dark.svg" />
-    <img width="70%" src="https://raw.githubusercontent.com/The-time-forever/The-time-forever/streak-assets/profile/streak.svg" alt="GitHub contribution total, current streak, and longest streak" />
+    <img width="88%" src="https://raw.githubusercontent.com/The-time-forever/The-time-forever/streak-assets/profile/streak.svg" alt="GitHub contribution total, current streak, and longest streak" />
   </picture>
 </div>
 
@@ -52,4 +52,4 @@
   </picture>
 </div>
 
-<sub>Wanzhou artwork and animation from <a href="https://act.mihoyo.com/zzz/event/e20261120reserve-auy9i1/index.html">Zenless Zone Zero</a> · © miHoYo</sub>
+<p align="center"><sub>Wanzhou artwork and animation from <a href="https://act.mihoyo.com/zzz/event/e20261120reserve-auy9i1/index.html">Zenless Zone Zero</a> · © miHoYo</sub></p>
