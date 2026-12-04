@@ -1,4 +1,4 @@
-name: Update streak stats
+name: Update streak stats and contribution board
 
 on:
   schedule:
@@ -6,6 +6,8 @@ on:
   push:
     paths:
       - ".github/workflows/streak-stats.yml"
+      - "scripts/style-streak-card.ps1"
+      - "scripts/update-contribution-board.mjs"
   workflow_dispatch:
 
 concurrency:
@@ -27,12 +29,26 @@ jobs:
       - name: Generate streak card
         uses: DenverCoder1/github-readme-streak-stats@v1
         with:
-          options: user=${{ github.repository_owner }}&hide_border=true&background=00000000&ring=C678DD&fire=E06C75&currStreakLabel=61AFEF&sideLabels=9DA5B4&dates=6E7681&currStreakNum=E6EDF3&sideNums=E6EDF3&disable_animations=true
+          options: user=${{ github.repository_owner }}&hide_border=true&background=00000000&stroke=D5DCEA&ring=AF7B2A&fire=467ACB&currStreakLabel=8C601C&sideLabels=3D4B67&dates=3D4B67&currStreakNum=8C601C&sideNums=3D4B67&card_width=740&card_height=170&disable_animations=true
           path: profile/streak.svg
 
-      - name: Publish streak card to the assets branch
+      - name: Add the signals divider and generate a dark streak card
+        shell: pwsh
+        run: ./scripts/style-streak-card.ps1 -Path profile/streak.svg
+
+      - name: Generate the contribution board
+        id: board
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE_OWNER: ${{ github.repository_owner }}
+        run: node scripts/update-contribution-board.mjs "$PROFILE_OWNER" "$RUNNER_TEMP/contribution-board.svg"
+
+      - name: Publish generated SVGs to the assets branch
+        env:
+          BOARD_OUTCOME: ${{ steps.board.outcome }}
         run: |
-          cp profile/streak.svg "$RUNNER_TEMP/streak.svg"
+          cp profile/streak.svg profile/streak-dark.svg "$RUNNER_TEMP/"
           git clean -fdx
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -46,7 +62,18 @@ jobs:
 
           git clean -fdx
           mkdir -p profile
-          cp "$RUNNER_TEMP/streak.svg" profile/streak.svg
-          git add profile/streak.svg
-          git commit -m "Update streak stats" || exit 0
+          cp "$RUNNER_TEMP/streak.svg" "$RUNNER_TEMP/streak-dark.svg" profile/
+          git add profile/streak.svg profile/streak-dark.svg
+          if [[ "$BOARD_OUTCOME" == success ]]; then
+            cp "$RUNNER_TEMP/contribution-board.svg" profile/contribution-board.svg
+            git add profile/contribution-board.svg
+          fi
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "Update profile stats"
           git push origin HEAD:streak-assets
+
+      - name: Report contribution board generation failure
+        if: ${{ !cancelled() && steps.board.outcome == 'failure' }}
+        run: exit 1

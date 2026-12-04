@@ -1,134 +1,55 @@
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-wordmark-dark.svg" />
+    <img src="./assets/profile-wordmark.svg" width="52%" alt="YiXuan Xu · @The-time-forever" />
+  </picture>
+  <img src="./assets/wanzhou-profile.gif" width="14%" alt="Chibi Wanzhou with gold horn accents and a red collar" />
+</h1>
+
+I'm an automation student at Xi'an Jiaotong University. I build Windows utilities, share FPGA and embedded lab projects, and run experiments on forecasting and tabular data.
+
+<p align="center">
+  <a href="https://the-time-forever.github.io/"><img src="https://img.shields.io/badge/Blog-273553?style=for-the-badge&logo=astro&logoColor=F3D494" alt="Personal blog" /></a>
+  <a href="https://github.com/The-time-forever?tab=repositories"><img src="https://img.shields.io/badge/Repositories-273553?style=for-the-badge&logo=github&logoColor=F3D494" alt="All repositories" /></a>
+  <a href="https://git-wrapped.com/profiles/The-time-forever"><img src="https://img.shields.io/badge/2026_Wrapped-8C601C?style=for-the-badge" alt="2026 GitHub Wrapped" /></a>
+  <img src="https://komarev.com/ghpvc/?username=The-time-forever&style=for-the-badge&color=3968AE&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
+
+## GitHub activity
+
 <div align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="YiXuan Xu — The-time-forever" />
+  <img align="middle" width="17.4%" src="./assets/wanzhou-activity.gif" alt="Smiling chibi Wanzhou with pink horn accents" />
+  <a href="https://github.com/The-time-forever">
+    <img align="middle" width="74%" src="https://raw.githubusercontent.com/The-time-forever/The-time-forever/streak-assets/profile/contribution-board.svg" alt="Daily contribution heatmap. Higher, brighter tiles represent days with more contributions." />
+  </a>
 </div>
 
-<br />
+## GitHub signals
 
-<div align="center">
-
-### Hi, I'm YiXuan 👋
-
-**Automation student · AI tool builder · Embedded systems explorer**
-
-I enjoy turning ideas into useful tools — from developer utilities and AI workflows  
-to embedded experiments, data projects, and small things that are simply fun to build.
-
-<br />
-
-[![Blog](https://img.shields.io/badge/Blog-18181B?style=for-the-badge&logo=astro&logoColor=white)](https://the-time-forever.github.io/)
-[![GitHub](https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/The-time-forever)
-[![Profile Views](https://komarev.com/ghpvc/?username=The-time-forever&style=for-the-badge&color=e06c75&label=PROFILE+VIEWS)](https://github.com/The-time-forever)
-
-</div>
-
----
-
-## `01.` About me
-
-```text
-name       YiXuan Xu
-handle     The-time-forever
-focus      Automation / Software / Embedded Systems / AI Tools
-mindset    learn → build → iterate → share
-```
-
--  Interested in **automation, embedded systems, agent and computer architecture**
--  Building and experimenting with **AI developer tools, agents and local workflows**
--  Enjoy **data analysis, modeling, automation scripts and research tooling**
--  Maintaining a personal blog for notes, experiments and things worth remembering
--  Always learning something slightly outside my comfort zone
-
----
-
-## `02.` Tech stack
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,c,python,ts,js,rust,latex,nodejs,markdown&theme=dark&perline=9" alt="Languages and markup" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=react,astro,git,github,arduino,vscode,visualstudio,androidstudio,linux,clion,pycharm,webstorm&theme=dark&perline=12" alt="Frameworks, platforms, tools and IDEs" />
-</div>
-
-<br />
-
-<div align="center">
-
-![FPGA](https://img.shields.io/badge/FPGA-111318?style=flat-square&logo=xilinx&logoColor=E01F27)
-![MATLAB](https://img.shields.io/badge/MATLAB-111318?style=flat-square&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-111318?style=flat-square&logo=playwright&logoColor=45BA4B)
-![Agent](https://img.shields.io/badge/Agent-111318?style=flat-square&logoColor=white)
-
-</div>
-
----
-
-## `03.` Featured work
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🧭 [RepoWiki Agent](https://github.com/The-time-forever/repowikiagent)
-
-Local-first CLI that turns a source repository into a structured, source-grounded Markdown wiki.
-
-`TypeScript` `CLI` `LLM` `Developer Tools`
-
-</td>
-<td width="50%" valign="top">
-
-### ✍️ [Academic Writing Suite](https://github.com/The-time-forever/academic-writing-suite)
-
-A modular skill suite for references, abstracts, paper structure and academic-writing workflows.
-
-`AI Skills` `Academic` `Writing Tools`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🐾 [Codex Pets](https://github.com/The-time-forever/Codex-Pets)
-
-A shareable collection of custom Codex pets, assets and installation guides.
-
-`Codex` `Customization` `Community`
-
-</td>
-<td width="50%" valign="top">
-
-### 🕷️ [ZZZ Spider](https://github.com/The-time-forever/zzzspider)
-
-A Playwright-based toolkit for collecting Zenless Zone Zero news and official downloadable resources.
-
-`Python` `Playwright` `Automation`
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-<strong>More notes → <a href="https://the-time-forever.github.io/">the-time-forever.github.io</a></strong>
-
-</div>
-
----
-
-## `04.` Currently exploring
-
-<div align="center">
-<code>Software Development</code> · <code>Embedded AI</code> · <code>LLM Agents</code> · <code>Developer Tooling</code>
-
-</div>
-
----
-
-## `05.` GitHub signals
-
-<div align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=The-time-forever&show_icons=true&hide_border=true&bg_color=00000000&title_color=e06c75&text_color=9da5b4&icon_color=61afef&ring_color=c678dd" alt="GitHub stats" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=The-time-forever&layout=compact&hide_border=true&bg_color=00000000&title_color=e06c75&text_color=9da5b4&langs_count=8" alt="Top languages" />
+<div>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/top-languages-dark.svg" />
+    <img align="right" width="48%" src="./assets/top-languages.svg" alt="Top languages" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=The-time-forever&show_icons=true&hide_border=true&bg_color=00000000&hide_rank=true&card_width=350&custom_title=GitHub%20overview&disable_animations=true&title_color=F3D494&text_color=CDD7EF&icon_color=A6B8FA" />
+    <img width="48%" src="https://github-stats-extended.vercel.app/api?username=The-time-forever&show_icons=true&hide_border=true&bg_color=00000000&hide_rank=true&card_width=350&custom_title=GitHub%20overview&disable_animations=true&title_color=8C601C&text_color=3D4B67&icon_color=4C63A5" alt="GitHub overview" />
+  </picture>
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/The-time-forever/The-time-forever/streak-assets/profile/streak.svg" alt="GitHub streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/The-time-forever/The-time-forever/streak-assets/profile/streak-dark.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/The-time-forever/The-time-forever/streak-assets/profile/streak.svg" alt="GitHub contribution total, current streak, and longest streak" />
+  </picture>
 </div>
+
+<div align="center">
+  <img align="middle" width="17.9%" src="./assets/wanzhou-signals.gif" alt="One-eyed chibi Wanzhou with golden stars" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=The-time-forever&hide=stars%2Ccommits%2Cprs%2Cissues%2Ccontribs&hide_title=true&hide_border=true&bg_color=00000000&card_width=120&disable_animations=true&text_color=F3D494&ring_color=82AAFF" />
+    <img align="middle" width="120" src="https://github-stats-extended.vercel.app/api?username=The-time-forever&hide=stars%2Ccommits%2Cprs%2Cissues%2Ccontribs&hide_title=true&hide_border=true&bg_color=00000000&card_width=120&disable_animations=true&text_color=8C601C&ring_color=467ACB" alt="GitHub Stats Extended rank" />
+  </picture>
+</div>
+
+<sub>Wanzhou artwork and animation from <a href="https://act.mihoyo.com/zzz/event/e20261120reserve-auy9i1/index.html">Zenless Zone Zero</a> · © miHoYo</sub>

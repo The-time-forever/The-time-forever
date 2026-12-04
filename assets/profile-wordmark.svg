@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="172" viewBox="40 56 500 172" role="img" aria-labelledby="title">
+  <title id="title">YiXuan Xu · @The-time-forever</title>
+  <defs>
+    <linearGradient id="gold" x2="0" y2="1">
+      <stop stop-color="#8c601c"/>
+      <stop offset=".45" stop-color="#a37120"/>
+      <stop offset="1" stop-color="#74480f"/>
+    </linearGradient>
+  </defs>
+  <path d="M51 71h30l9-9h33" fill="none" stroke="#c74e87" stroke-width="4"/>
+  <text x="46" y="169" fill="url(#gold)" font-family="Arial, Helvetica, sans-serif" font-size="93" font-weight="900" letter-spacing="-5">YiXuan Xu</text>
+  <text x="52" y="214" fill="#4c5877" font-family="Consolas, Menlo, monospace" font-size="25">@The-time-forever</text>
+</svg>
