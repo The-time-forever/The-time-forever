@@ -1,4 +1,4 @@
-<h1>
+<h1 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-wordmark-dark.svg" />
     <img src="./assets/profile-wordmark.svg" width="52%" alt="YiXuan Xu · @The-time-forever" />
@@ -40,7 +40,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/The-time-forever/The-time-forever/streak-assets/profile/streak-dark.svg" />
-    <img width="100%" src="https://raw.githubusercontent.com/The-time-forever/The-time-forever/streak-assets/profile/streak.svg" alt="GitHub contribution total, current streak, and longest streak" />
+    <img width="70%" src="https://raw.githubusercontent.com/The-time-forever/The-time-forever/streak-assets/profile/streak.svg" alt="GitHub contribution total, current streak, and longest streak" />
   </picture>
 </div>
 
