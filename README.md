@@ -34,10 +34,10 @@
     <img align="top" width="400" src="https://github-stats-extended.vercel.app/api?username=The-time-forever&show_icons=true&hide_border=true&bg_color=00000000&hide_rank=true&card_width=350&custom_title=GitHub%20overview&disable_animations=true&title_color=8C601C&text_color=3D4B67&icon_color=4C63A5" alt="GitHub overview" />
   </picture>
   <picture>
-    <source width="285" media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/top-languages-dark.svg" />
-    <source width="285" media="(max-width: 600px)" srcset="./assets/top-languages.svg" />
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/top-languages-dark.svg" />
-    <img align="top" width="400" src="./assets/top-languages.svg" alt="Top languages" />
+    <source width="285" media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/The-time-forever/The-time-forever/streak-assets/profile/top-languages-dark.svg" />
+    <source width="285" media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/The-time-forever/The-time-forever/streak-assets/profile/top-languages.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/The-time-forever/The-time-forever/streak-assets/profile/top-languages-dark.svg" />
+    <img align="top" width="400" src="https://raw.githubusercontent.com/The-time-forever/The-time-forever/streak-assets/profile/top-languages.svg" alt="Top languages" />
   </picture>
 </div>
 

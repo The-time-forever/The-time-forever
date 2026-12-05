@@ -1,4 +1,4 @@
-name: Update streak stats and contribution board
+name: Update profile statistics
 
 on:
   schedule:
@@ -7,6 +7,7 @@ on:
     paths:
       - ".github/workflows/streak-stats.yml"
       - "scripts/style-streak-card.ps1"
+      - "scripts/update-top-languages.ps1"
       - "scripts/update-contribution-board.mjs"
       - "scripts/fonts/**"
       - "package.json"
@@ -59,9 +60,16 @@ jobs:
           PROFILE_OWNER: ${{ github.repository_owner }}
         run: node scripts/update-contribution-board.mjs "$PROFILE_OWNER" "$RUNNER_TEMP/contribution-board.svg"
 
+      - name: Generate top languages cards
+        id: languages
+        continue-on-error: true
+        shell: pwsh
+        run: ./scripts/update-top-languages.ps1 -OutputPath "$env:RUNNER_TEMP/top-languages.svg"
+
       - name: Publish generated SVGs to the assets branch
         env:
           BOARD_OUTCOME: ${{ steps.board.outcome }}
+          LANGUAGES_OUTCOME: ${{ steps.languages.outcome }}
         run: |
           cp profile/streak.svg profile/streak-dark.svg "$RUNNER_TEMP/"
           git clean -fdx
@@ -83,12 +91,16 @@ jobs:
             cp "$RUNNER_TEMP/contribution-board.svg" profile/contribution-board.svg
             git add profile/contribution-board.svg
           fi
+          if [[ "$LANGUAGES_OUTCOME" == success ]]; then
+            cp "$RUNNER_TEMP/top-languages.svg" "$RUNNER_TEMP/top-languages-dark.svg" profile/
+            git add profile/top-languages.svg profile/top-languages-dark.svg
+          fi
           if git diff --cached --quiet; then
             exit 0
           fi
           git commit -m "Update profile stats"
           git push origin HEAD:streak-assets
 
-      - name: Report contribution board generation failure
-        if: ${{ !cancelled() && (steps.deps.outcome == 'failure' || steps.board.outcome == 'failure') }}
+      - name: Report asset generation failure
+        if: ${{ !cancelled() && (steps.deps.outcome == 'failure' || steps.board.outcome == 'failure' || steps.languages.outcome == 'failure') }}
         run: exit 1
