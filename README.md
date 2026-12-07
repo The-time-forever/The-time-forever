@@ -15,6 +15,39 @@
   <img src="https://komarev.com/ghpvc/?username=The-time-forever&style=for-the-badge&color=3968AE&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
+## Skills
+
+### Operating systems
+
+<p>
+  <img src="https://skillicons.dev/icons?i=windows" alt="Windows" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=ubuntu" alt="Ubuntu" width="48" height="48" />
+</p>
+
+### Languages &amp; Frameworks
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py" alt="Python" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=rust" alt="Rust" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=c" alt="C" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=astro" alt="Astro" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=tauri" alt="Tauri" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=pytorch" alt="PyTorch" width="48" height="48" />
+</p>
+
+### Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git" alt="Git" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=powershell" alt="PowerShell" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=md" alt="Markdown" width="48" height="48" />
+  <img src="https://skillicons.dev/icons?i=latex" alt="LaTeX" width="48" height="48" />
+</p>
+
 ## GitHub activity
 
 <div align="center">
