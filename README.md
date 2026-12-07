@@ -6,7 +6,7 @@
   <img src="./assets/wanzhou-profile.gif" width="14%" alt="Chibi Sunbringer with gold horn accents and a red collar" />
 </h1>
 
-<p align="center">I'm an automation student at Xi'an Jiaotong University. Nice to meet you！</p>
+<h3 align="center">I'm an automation student at Xi'an Jiaotong University. Nice to meet you！</h3>
 
 <p align="center">
   <a href="https://the-time-forever.github.io/"><img src="https://img.shields.io/badge/Blog-273553?style=for-the-badge&logo=astro&logoColor=F3D494" alt="Personal blog" /></a>
