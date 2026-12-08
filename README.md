@@ -9,10 +9,10 @@
 <h3 align="center">I'm an automation student at Xi'an Jiaotong University. Nice to meet you！</h3>
 
 <p align="center">
-  <a href="https://the-time-forever.github.io/"><img src="https://img.shields.io/badge/Blog-273553?style=for-the-badge&logo=astro&logoColor=F3D494" alt="Personal blog" /></a>
-  <a href="https://github.com/The-time-forever?tab=repositories"><img src="https://img.shields.io/badge/Repositories-273553?style=for-the-badge&logo=github&logoColor=F3D494" alt="All repositories" /></a>
-  <a href="https://git-wrapped.com/profiles/The-time-forever"><img src="https://img.shields.io/badge/2026_Wrapped-8C601C?style=for-the-badge" alt="2026 GitHub Wrapped" /></a>
-  <img src="https://komarev.com/ghpvc/?username=The-time-forever&style=for-the-badge&color=3968AE&label=PROFILE+VIEWS" alt="Profile views" />
+  <a href="https://the-time-forever.github.io/"><img height="26" src="https://img.shields.io/badge/Blog-273553?style=for-the-badge&logo=astro&logoColor=F3D494" alt="Personal blog" /></a>
+  <a href="https://github.com/The-time-forever?tab=repositories"><img height="26" src="https://img.shields.io/badge/Repositories-273553?style=for-the-badge&logo=github&logoColor=F3D494" alt="All repositories" /></a>
+  <a href="https://git-wrapped.com/profiles/The-time-forever"><img height="26" src="https://img.shields.io/badge/2026_Wrapped-8C601C?style=for-the-badge" alt="2026 GitHub Wrapped" /></a>
+  <img height="26" src="https://komarev.com/ghpvc/?username=The-time-forever&style=for-the-badge&color=3968AE&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
 ## Skills
